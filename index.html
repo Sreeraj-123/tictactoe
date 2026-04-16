@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe-GAME</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="instructions-container" id="instructions">
+        <h1>Welcome to Tic Tac Toe</h1>
+        <div class="instructions-text">
+            <p><strong>Instructions:</strong></p>
+            <ul>
+                <li>Player 'O' starts the game.</li>
+                <li>Players take turns marking a square with their symbol.</li>
+                <li>First player to get 3 in a row (vertical, horizontal, or diagonal) wins.</li>
+                <li>If all squares are filled and no one wins, it's a draw.</li>
+            </ul>
+        </div>
+        <a href="#mainGame"><button id="startBtn">Start Game</button></a>
+    </div>
+
+    <div class="msg-container hide">
+        <p id="msg">Winner</p>
+        <button id="newBtn">New Game</button>
+    </div>
+    <main class="hide" id="mainGame">
+        <h1>Tic Tac Toe</h1>
+        <div class="container">
+            <div class="game">
+                <button class="box boxTxtColor"></button>
+                <button class="box boxTxtColor"></button>
+                <button class="box boxTxtColor"></button>
+                <button class="box boxTxtColor"></button>
+                <button class="box boxTxtColor"></button>
+                <button class="box boxTxtColor"></button>
+                <button class="box boxTxtColor"></button>
+                <button class="box boxTxtColor"></button>
+                <button class="box boxTxtColor"></button>
+            </div>
+        </div>
+        <button id="resetBtn">Reset Game</button>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>

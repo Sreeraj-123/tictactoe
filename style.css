@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.game {
+    height: 60vh;
+    width: 60vh;
+    align-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 30%;
+    width: 30%;
+    background: whitesmoke;
+    border-radius: 3vh;
+    border: 0px;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.2);
+    font-size: 8vmin;
+    color: #EE4266;
+
+
+}
+
+.box:hover {
+    background: rgb(193, 192, 192);
+}
+
+.boxTxtColor {
+    color: #353A47
+}
+
+body {
+    background-color: #EAE2B7;
+    text-align: center;
+    color: #003049;
+    align-items: center;
+
+}
+
+h1 {
+    margin-top: 3vh;
+    margin-bottom: 3vh;
+    font-size: 8vmin;
+}
+
+.container {
+    align-content: center;
+    align-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+#resetBtn {
+    margin-top: 5vh;
+    height: 8vh;
+    width: 30vw;
+    border-radius: 10px;
+    background-color: #84714F;
+    color: aliceblue;
+    border: none;
+    font-size: 3vmin;
+    margin-bottom: 2rem;
+}
+
+#msg {
+    color: #A50104;
+    font-size: 5vmin;
+}
+
+#newBtn {
+    height: 8vh;
+    width: 30vh;
+    border-radius: 10px;
+    margin-top: 10vmin;
+    background-color: #84714F;
+    color: aliceblue;
+    border: none;
+    font-size: 3vmin;
+}
+
+
+.msg-container {
+    height: 80vmin;
+    margin-top: 30vmin;
+}
+
+.hide {
+    display: none;
+}
+
+.instructions-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.instructions-text {
+    text-align: left;
+    margin: 4vh 0;
+    font-size: 3vmin;
+    line-height: 1.5;
+    background: #fdfaf0;
+    padding: 3vmin;
+    border-radius: 10px;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.1);
+}
+
+.instructions-text ul {
+    list-style-position: inside;
+}
+
+#startBtn {
+    height: 8vh;
+    width: 30vw;
+    border-radius: 10px;
+    background-color: #84714F;
+    color: aliceblue;
+    border: none;
+    font-size: 3vmin;
+    cursor: pointer;
+}
+
+#startBtn:hover,
+#resetBtn:hover,
+#newBtn:hover {
+    opacity: 0.9;
+}
